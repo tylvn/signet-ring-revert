@@ -1,0 +1,11 @@
+{
+  "id": "SignetRingRevert",
+  "name": "Signet Ring Revert (图章戒指回调)",
+  "author": "Xia",
+  "version": "1.0.0",
+  "description": "Reverts the v0.110.0 nerf to Nonupeipe's Ancient relic Signet Ring: upon pickup, gain 999 Gold again (instead of 888). All language descriptions update automatically via the {Gold} dynamic variable. Standalone (no framework dependency).",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "min_game_version": "0.115.0"
+}
